@@ -1,0 +1,33 @@
+# Generated analysis outputs
+output/
+
+# Raw summary statistics (download separately, see data/README.md)
+data/eqtl/
+data/gwas/
+data/reference/*.bed
+data/reference/*.bim
+data/reference/*.fam
+data/reference/plink_win64/
+
+# Figures produced by the pipeline
+*.pdf
+*.png
+*.tif
+*.tiff
+
+# R artefacts
+.Rhistory
+.RData
+.Rapp.history
+.Rproj.user/
+*.Rproj
+
+# Python artefacts
+__pycache__/
+*.pyc
+*.pyo
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+desktop.ini

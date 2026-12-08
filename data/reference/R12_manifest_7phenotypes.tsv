@@ -1,0 +1,8 @@
+﻿phenotype	phenocode	category	num_cases	num_controls	num_gw_significant	lambda	url
+Spondyloarthritis	SPONDYLOARTHRITIS	Comorbidities of Interstitial lung disease endpoints	8508	451874	NA	NA	https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_SPONDYLOARTHRITIS.gz
+Ankylosing spondylitis	M13_ANKYLOSPON	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	3838	353224	NA	NA	https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_ANKYLOSPON.gz
+Ankylosing spondylitis, strict definition	M13_ANKYLOSPON_STRICT	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	1705	496755	NA	NA	https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_ANKYLOSPON_STRICT.gz
+Psoriasis	L12_PSORIASIS	XII Diseases of the skin and subcutaneous tissue (L12_)	12760	482181	NA	NA	https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_L12_PSORIASIS.gz
+Crohn disease (strict)	K11_CD_STRICT2	XI Diseases of the digestive system (K11_)	2489	497622	NA	NA	https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_K11_CD_STRICT2.gz
+Ulcerative colitis (strict)	K11_UC_STRICT2	XI Diseases of the digestive system (K11_)	7220	492160	NA	NA	https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_K11_UC_STRICT2.gz
+Inflammatory bowel disease, strict	K11_IBD_STRICT	XI Diseases of the digestive system (K11_)	10960	489388	NA	NA	https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_K11_IBD_STRICT.gz
